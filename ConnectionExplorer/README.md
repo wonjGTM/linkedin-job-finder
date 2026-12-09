@@ -22,7 +22,11 @@ Most job searches start with job boards. ConnectionExplorer starts with the peop
 - Never invents jobs, people, links or relationships.
 - States which capability tier it is running at (Full, Standard, Search-only, Lite, Chat only) and what coverage it could not reach.
 
-## Installation
+## Quick start (no install)
+
+New to skills? Open [PROMPT.md](PROMPT.md), copy everything below the line, and paste it into a new chat with an AI assistant that can read files, run code and browse the web. The assistant walks you through exporting your LinkedIn connections, uploading your resume and confirming your preferences, then runs the full search. It follows the same workflow as the skill.
+
+## Installation (as a skill)
 
 1. Download or clone this repository.
 2. Zip the `ConnectionExplorer` folder (with `SKILL.md` at its top level).
@@ -51,6 +55,7 @@ ConnectionExplorer/
 ├── SKILL.md                 # Skill entry point
 ├── references/
 │   └── workflow.md          # Full workflow and output contract
+├── PROMPT.md                # Copy-and-paste version, no install needed
 ├── README.md
 └── LICENSE
 ```
