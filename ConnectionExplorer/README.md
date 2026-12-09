@@ -8,7 +8,8 @@ Most job searches start with job boards. ConnectionExplorer starts with the peop
 
 - **Imports your network** from a LinkedIn `Connections.csv` export (or the data-archive ZIP), deduplicates contacts and normalizes company names.
 - **Builds your profile** from your resume — skills, seniority, role families and adjacent roles — and confirms targets and hard constraints with you in one turn.
-- **Verifies roles on live job boards** (Greenhouse, Ashby, Lever, Workday and company careers pages). Aggregators are treated as leads only; every role is marked *Verified open*, *Closed* or *Could not verify*.
+- **Sweeps every connected company, not a shortlist.** By default it searches every company in your export, in batches, saving progress after each one. Preferred companies affect scoring and queue order only, never which companies get searched. Until every company is searched or marked as having no public board, results are reported as "X of Y companies searched." An optional 25-company quick look is available and is clearly labeled as partial.
+- **Verifies roles on live job boards** (Greenhouse, Ashby, Lever, Workday and company careers pages). It reads each board in full and checks every listing for relevant and adjacent titles. Aggregators are treated as leads only; every role is marked *Verified open*, *Closed* or *Could not verify*.
 - **Scores each job 0–100** on role fit, network access, company fit and freshness, with a one-line rationale.
 - **Recommends a networking play** per role (direct referral, insider conversation, warm intro, reconnect, validate first) and drafts short, personalized outreach messages under 80 words.
 - **Delivers a workbook** — a native Google Sheet if Google Drive/Sheets is connected, otherwise a formatted XLSX — with Dashboard, Job Opportunities, Network Intelligence, Outreach, Emerging Opportunities, Search Coverage and Settings tabs.
@@ -40,7 +41,7 @@ To get your connections: LinkedIn → Settings & Privacy → Data privacy → [D
 Follow-up prompts:
 
 - *Refresh:* "Use ConnectionExplorer to refresh this workbook, preserve my notes and statuses, and report changes."
-- *Expand:* "Continue the next 25 pending companies in Search Coverage."
+- *Continue the sweep:* "Continue ConnectionExplorer from the next pending company in Search Coverage."
 - *Network update:* "Here's a new Connections.csv — update my ConnectionExplorer network."
 
 ## Files
